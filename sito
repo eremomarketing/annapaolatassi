@@ -1,0 +1,843 @@
+<!DOCTYPE html> 
+<html lang="it"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Wedding Planner Marche | Anna Paola Tassi - Organizzazione Matrimoni nelle Marche</title> 
+<meta name="description" content="Anna Paola Tassi, Wedding Planner professionista nelle Marche. Organizzazione matrimoni, eventi e cerimonie ad Ancona, Pesaro, Fermo, Macerata e Ascoli Piceno. Trasformo i vostri sogni in realtà."> 
+<meta name="author" content="Anna Paola Tassi - Wedding Planner"> <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"> 
+<meta name="googlebot" content="index, follow"> 
+<link rel="canonical" href="https://www.annapaolatassi.it/"> 
+<meta name="geo.region" content="IT-AN"> 
+<meta name="geo.placename" content="Marche, Italia"> 
+<meta name="geo.position" content="43.6158;13.5189"> 
+<meta name="ICBM" content="43.6158, 13.5189"> 
+<meta property="og:title" content="Wedding Planner Marche | Anna Paola Tassi - Organizzazione Matrimoni"> 
+<meta property="og:description" content="Wedding Planner professionista nelle Marche. Organizzo matrimoni da sogno ad Ancona, Pesaro, Fermo, Macerata e Ascoli Piceno. Richiedi una consulenza gratuita."> 
+<meta property="og:image" 
+content="https://i.ibb.co/v4vjndVs/1-20251028-121300-0000.png"> 
+<meta property="og:url" content="https://www.annapaolatassi.it/"> 
+<meta property="og:type" content="website"> 
+<meta property="og:locale" content="it_IT"> 
+<meta property="og:site_name" content="Anna Paola Tassi Wedding Planner"> <meta name="twitter:card" content="summary_large_image"> 
+<meta name="twitter:title" content="Wedding Planner Marche | Anna Paola Tassi"> <meta name="twitter:description" content="Wedding Planner professionista nelle Marche. Organizzo matrimoni da sogno. Richiedi una consulenza gratuita."> 
+<meta name="twitter:image" 
+content="https://i.ibb.co/v4vjndVs/1-20251028-121300-0000.png"> 
+<script type="application/ld+json"> 
+{ 
+"@context": "https://schema.org", 
+"@type": "LocalBusiness", 
+"name": "Anna Paola Tassi - Wedding Planner Marche", 
+"image": "https://i.ibb.co/v4vjndVs/1-20251028-121300-0000.png", 
+"description": "Wedding Planner professionista nelle Marche. Organizzazione matrimoni, eventi e cerimonie ad Ancona, Pesaro, Fermo, Macerata e Ascoli Piceno.", "url": "https://www.annapaolatassi.it/", 
+"telephone": "+39 335 841 9575", 
+"email": "annapaolatassi@gmail.com",
+"priceRange": "€€€", 
+"address": {"@type": "PostalAddress","addressRegion": "Marche","addressCountry": "IT"}, 
+"geo": {"@type": "GeoCoordinates","latitude": "43.6158","longitude": "13.5189"}, "areaServed": [ 
+{"@type": "State","name": "Marche"}, 
+{"@type": "City","name": "Ancona"}, 
+{"@type": "City","name": "Pesaro"}, 
+{"@type": "City","name": "Urbino"}, 
+{"@type": "City","name": "Fermo"}, 
+{"@type": "City","name": "Macerata"}, 
+{"@type": "City","name": "Ascoli Piceno"}, 
+{"@type": "City","name": "Perugia"}, 
+{"@type": "Country","name": "Italia"} 
+], 
+"openingHoursSpecification": { 
+"@type": "OpeningHoursSpecification", 
+"dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", 
+"closes": "19:00" 
+}, 
+"sameAs": [ 
+"https://www.instagram.com/annapaolatassi", 
+"https://www.matrimonio.com/wedding-planner/anna-paola-wedding-and-event-planner--e38 9189" 
+] 
+} 
+</script> 
+<script type="application/ld+json"> 
+{ 
+"@context": "https://schema.org", 
+"@type": "Service", 
+"serviceType": "Wedding Planning", 
+"provider": {"@type": "LocalBusiness","name": "Anna Paola Tassi - Wedding Planner Marche"}, 
+"areaServed": {"@type": "Country","name": "Italia"}, 
+"description": "Servizi di wedding planning completi: Full Planning, Coordinamento del giorno, Design & Styling, Destination Wedding.", 
+"offers": {"@type": "Offer","availability": "https://schema.org/InStock"} 
+} 
+</script> 
+<script type="application/ld+json"> 
+{ 
+"@context": "https://schema.org", 
+"@type": "Person",
+"name": "Anna Paola Tassi", 
+"jobTitle": "Wedding Planner", 
+"description": "Wedding Planner professionista con esperienza nell'organizzazione di matrimoni", 
+"url": "https://www.annapaolatassi.it/", 
+"sameAs": [ 
+"https://www.instagram.com/annapaolatassi", 
+"https://www.matrimonio.com/wedding-planner/anna-paola-wedding-and-event-planner--e38 9189" 
+], 
+"worksFor": {"@type": "Organization","name": "Anna Paola Wedding and Event Planner"} 
+} 
+</script> 
+<script type="application/ld+json"> 
+{ 
+"@context": "https://schema.org", 
+"@type": "FAQPage", 
+"mainEntity": [ 
+{ 
+"@type": "Question", 
+"name": "In cosa consiste nello specifico il lavoro di una wedding planner?", "acceptedAnswer": {"@type": "Answer","text": "Una wedding planner è la professionista che trasforma la vostra visione in realtà, accompagnandovi in ogni fase dell'organizzazione. Mi occupo della ricerca e selezione delle location, della scelta e coordinamento di tutti i fornitori, della gestione del budget e delle tempistiche, della creazione del concept estetico e del design dell'evento."} 
+}, 
+{ 
+"@type": "Question", 
+"name": "Una wedding planner è solo per chi ha un budget elevato?", 
+"acceptedAnswer": {"@type": "Answer","text": "Assolutamente no. Grazie alla mia esperienza e alla rete di fornitori consolidata, sono in grado di ottimizzare ogni euro investito, evitare sprechi e negoziare condizioni migliori."} 
+}, 
+{ 
+"@type": "Question", 
+"name": "Affidarsi a una wedding planner permette davvero di risparmiare?", "acceptedAnswer": {"@type": "Answer","text": "Sì, nella maggior parte dei casi comporta un risparmio significativo grazie ai rapporti consolidati con i fornitori e all'esperienza nel gestire il budget."} 
+}, 
+{ 
+"@type": "Question", 
+"name": "Organizzi matrimoni solo nelle Marche?",
+"acceptedAnswer": {"@type": "Answer","text": "No, sono disponibile ad organizzare matrimoni ed eventi in tutta Italia e anche all'estero per destination wedding."} }, 
+{ 
+"@type": "Question", 
+"name": "Sarai presente nel giorno del matrimonio?", 
+"acceptedAnswer": {"@type": "Answer","text": "Assolutamente sì. Sarò al vostro fianco coordinando ogni momento della giornata."} 
+}, 
+{ 
+"@type": "Question", 
+"name": "Con quanto anticipo dovremmo contattarti?", 
+"acceptedAnswer": {"@type": "Answer","text": "L'ideale sarebbe circa 12 mesi di anticipo, ma sono specializzata anche nel coordinamento last minute."} }, 
+{ 
+"@type": "Question", 
+"name": "E se non avessimo ancora un'idea chiara del budget?", 
+"acceptedAnswer": {"@type": "Answer","text": "Nessun problema. Insieme analizzeremo le vostre priorità e vi aiuterò a definire un budget realistico."} }, 
+{ 
+"@type": "Question", 
+"name": "In cosa consiste il primo incontro conoscitivo?", 
+"acceptedAnswer": {"@type": "Answer","text": "Il primo incontro è gratuito e senza impegno, dedicato a conoscerci e capire i vostri sogni e aspettative."} 
+}, 
+{ 
+"@type": "Question", 
+"name": "Chi prende le decisioni finali sul matrimonio?", 
+"acceptedAnswer": {"@type": "Answer","text": "Le decisioni sono sempre e unicamente vostre al 100%. Voi sognate, io realizzo."} 
+} 
+] 
+} 
+</script> 
+<meta name="theme-color" content="#1e3a5f"> 
+<meta name="msapplication-TileColor" content="#1e3a5f"> 
+<meta http-equiv="X-UA-Compatible" content="IE=edge"> 
+<link rel="preconnect" href="https://fonts.googleapis.com"> 
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+<link 
+href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,40 0;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"> 
+<link rel="stylesheet" 
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style> 
+:root { 
+--primary-blue: #1e3a5f; 
+--secondary-blue: #2c5282; 
+--light-blue: #e8f0f7; 
+--accent-blue: #4a7ab0; 
+--white: #ffffff; 
+--off-white: #f8f9fa; 
+--cream: #fdfcfb; 
+--text-dark: #2d3436; 
+--text-light: #636e72; 
+--gold: #c9a962; 
+--font-heading: 'Cormorant Garamond', serif; 
+--font-body: 'Montserrat', sans-serif; 
+--transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); 
+} 
+* { margin: 0; padding: 0; box-sizing: border-box; } 
+html { scroll-behavior: smooth; } 
+body { font-family: var(--font-body); font-size: 16px; line-height: 1.6; color: var(--text-dark); background-color: var(--white); overflow-x: hidden; } 
+a { text-decoration: none; color: inherit; } 
+img { max-width: 100%; height: auto; } 
+.container { max-width: 1400px; margin: 0 auto; padding: 0 5%; } 
+/* PRELOADER */ 
+.preloader { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: var(--white); display: flex; justify-content: center; align-items: center; z-index: 9999; transition: opacity 0.5s ease, visibility 0.5s ease; } 
+.preloader.hidden { opacity: 0; visibility: hidden; pointer-events: none; } .preloader-content { text-align: center; } 
+.preloader-text { font-family: var(--font-heading); font-size: 2.5rem; color: var(--primary-blue); font-weight: 400; letter-spacing: 0.2rem; } 
+.preloader-line { width: 150px; height: 2px; background: var(--light-blue); margin: 20px auto; position: relative; overflow: hidden; } 
+.preloader-line::after { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: var(--primary-blue); animation: loading 1.5s ease-in-out infinite; } @keyframes loading { 0% { left: -100%; } 100% { left: 100%; } } 
+/* LIGHTBOX */ 
+.lightbox { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.95); display: flex; justify-content: center; align-items: center; z-index: 10000; opacity: 0; visibility: hidden; transition: opacity 0.3s ease, visibility 0.3s ease; } .lightbox.active { opacity: 1; visibility: visible; } 
+.lightbox-image { max-width: 90%; max-height: 90vh; object-fit: contain; border-radius: 4px; transform: scale(0.9); transition: transform 0.3s ease; } 
+.lightbox.active .lightbox-image { transform: scale(1); }
+.lightbox-close { position: absolute; top: 20px; right: 30px; font-size: 3rem; color: var(--white); background: none; border: none; cursor: pointer; transition: var(--transition); line-height: 1; } 
+.lightbox-close:hover { color: var(--gold); transform: rotate(90deg); } 
+/* NAVBAR */ 
+.navbar { position: fixed; top: 0; left: 0; width: 100%; padding: 20px 0; z-index: 1000; transition: var(--transition); } 
+.navbar.scrolled { background: rgba(255,255,255,0.98); padding: 15px 0; box-shadow: 0 2px 30px rgba(0,0,0,0.08); } 
+.nav-container { max-width: 1400px; margin: 0 auto; padding: 0 5%; display: flex; justify-content: space-between; align-items: center; } 
+.logo { display: flex; flex-direction: column; align-items: flex-start; cursor: pointer; } .logo-text { font-family: var(--font-heading); font-size: 1.8rem; font-weight: 400; color: var(--white); letter-spacing: 0.1rem; transition: var(--transition); } 
+.navbar.scrolled .logo-text { color: var(--primary-blue); } 
+.logo-subtitle { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.3rem; color: rgba(255,255,255,0.8); margin-top: 2px; transition: var(--transition); } .navbar.scrolled .logo-subtitle { color: var(--accent-blue); } 
+.nav-menu { display: flex; gap: 35px; } 
+.nav-link { font-size: 0.85rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.15rem; color: var(--white); position: relative; padding: 5px 0; transition: var(--transition); cursor: pointer; } 
+.navbar.scrolled .nav-link { color: var(--text-dark); } 
+.nav-link::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 1px; background: var(--gold); transition: var(--transition); } 
+.nav-link:hover::after, .nav-link.active::after { width: 100%; } 
+.nav-toggle { display: none; flex-direction: column; gap: 6px; cursor: pointer; padding: 10px; z-index: 1001; } 
+.nav-toggle span { width: 25px; height: 2px; background: var(--white); transition: var(--transition); } 
+.navbar.scrolled .nav-toggle span { background: var(--primary-blue); } 
+.nav-toggle.active span { background: var(--primary-blue); } 
+.nav-toggle.active span:nth-child(1) { transform: rotate(45deg) translate(6px, 6px); } .nav-toggle.active span:nth-child(2) { opacity: 0; } 
+.nav-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(6px, -6px); } 
+/* HERO */ 
+.hero { position: relative; height: 100vh; display: flex; justify-content: center; align-items: center; overflow: hidden; background: #000; } 
+.hero-video-container { position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: hidden; pointer-events: none; } 
+.hero-video-wrapper { position: absolute; top: 50%; left: 50%; width: 100vw; height: 100vh; transform: translate(-50%, -50%); pointer-events: none; } 
+.hero-video-wrapper iframe { position: absolute; top: 50%; left: 50%; width: 100vw; height: 56.25vw; min-height: 100vh; min-width: 177.78vh; transform: translate(-50%, -50%); border: none; pointer-events: none; }
+.hero-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, rgba(30,58,95,0.6) 0%, rgba(30,58,95,0.4) 50%, rgba(30,58,95,0.7) 100%); z-index: 1; } 
+.hero-content { position: relative; z-index: 2; text-align: center; color: var(--white); padding: 0 20px; } 
+.hero-title { font-family: var(--font-heading); font-size: clamp(3rem, 8vw, 6rem); font-weight: 300; letter-spacing: 0.1rem; margin-bottom: 15px; opacity: 0; animation: fadeInUp 1s ease 0.2s forwards; } 
+.hero-subtitle { font-family: var(--font-body); font-size: clamp(0.8rem, 2vw, 1rem); font-weight: 400; text-transform: uppercase; letter-spacing: 0.4rem; margin-bottom: 30px; opacity: 0; animation: fadeInUp 1s ease 0.35s forwards; } 
+.hero-tagline { font-family: var(--font-heading); font-size: clamp(1.1rem, 2.5vw, 1.6rem); font-weight: 300; font-style: italic; margin-bottom: 40px; opacity: 0; animation: fadeInUp 1s ease 0.5s forwards; } 
+.hero-btn { display: inline-block; padding: 18px 50px; background: transparent; border: 1px solid var(--white); color: var(--white); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.2rem; transition: var(--transition); opacity: 0; animation: fadeInUp 1s ease 0.65s forwards; cursor: pointer; } 
+.hero-btn:hover { background: var(--white); color: var(--primary-blue); } .scroll-indicator { position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; color: var(--white); z-index: 2; } 
+.scroll-line { width: 1px; height: 60px; background: linear-gradient(to bottom, var(--white), transparent); animation: scrollPulse 2s ease infinite; } 
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } } 
+@keyframes scrollPulse { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } } 
+/* SECTIONS */ 
+.section-subtitle { font-family: var(--font-body); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.3rem; color: var(--accent-blue); display: block; margin-bottom: 15px; } 
+.section-title { font-family: var(--font-heading); font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 400; color: var(--primary-blue); margin-bottom: 20px; line-height: 1.2; } .section-description { font-size: 1rem; color: var(--text-light); max-width: 600px; margin: 0 auto; } 
+.section-header { text-align: center; margin-bottom: 60px; } 
+/* ABOUT */ 
+.about { padding: 120px 0; background: var(--cream); } 
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; } 
+.about-image { position: relative; } 
+.image-frame { position: relative; overflow: hidden; } 
+.image-frame::before { content: ''; position: absolute; top: 20px; left: 20px; right: -20px; bottom: -20px; border: 1px solid var(--accent-blue); z-index: -1; } 
+.image-frame img { width: 100%; height: 600px; object-fit: cover; transition: transform 0.6s ease; }
+.image-frame:hover img { transform: scale(1.05); } 
+/* CERTIFICATO */ 
+.certificate-overlay { position: absolute; bottom: -30px; right: -30px; width: 200px; z-index: 10; filter: drop-shadow(0 10px 30px rgba(30,58,95,0.25)); transition: transform 0.4s ease, filter 0.4s ease; cursor: pointer; } 
+.certificate-overlay:hover { transform: scale(1.05) rotate(-1deg); filter: drop-shadow(0 15px 40px rgba(30,58,95,0.35)); } 
+.certificate-overlay img { width: 100%; height: auto; border-radius: 4px; } .certificate-overlay::before { content: ''; position: absolute; top: -6px; left: -6px; right: -6px; bottom: -6px; border: 1px solid var(--gold); border-radius: 6px; opacity: 0.5; pointer-events: none; } 
+.about-text { color: var(--text-light); margin-bottom: 20px; line-height: 1.9; text-align: justify; } 
+.about-btn { display: inline-block; padding: 18px 40px; background: var(--primary-blue); color: var(--white); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.15rem; margin-top: 20px; transition: var(--transition); cursor: pointer; } 
+.about-btn:hover { background: var(--secondary-blue); } 
+/* SERVICES */ 
+.services { padding: 120px 0; background: var(--white); } 
+.services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; } .service-card { padding: 50px 35px; background: var(--off-white); text-align: center; transition: var(--transition); position: relative; overflow: hidden; display: flex; flex-direction: column; min-height: 420px; } 
+.service-card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: var(--primary-blue); transform: scaleX(0); transition: var(--transition); } .service-card:hover { transform: translateY(-10px); box-shadow: 0 20px 50px rgba(30,58,95,0.1); } 
+.service-card:hover::before { transform: scaleX(1); } 
+.service-icon { width: 80px; height: 80px; margin: 0 auto 25px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--accent-blue); border-radius: 50%; font-size: 1.8rem; color: var(--primary-blue); transition: var(--transition); } 
+.service-card:hover .service-icon { background: var(--primary-blue); color: var(--white); } .service-title { font-family: var(--font-heading); font-size: 1.5rem; color: 
+var(--primary-blue); margin-bottom: 15px; } 
+.service-text { font-size: 0.9rem; color: var(--text-light); line-height: 1.7; flex-grow: 1; } .service-link-wrapper { margin-top: auto; padding-top: 20px; } 
+.service-link { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1rem; color: var(--primary-blue); display: inline-flex; align-items: center; gap: 8px; transition: var(--transition); cursor: pointer; } 
+.service-link:hover { color: var(--accent-blue); gap: 15px; } 
+/* PORTFOLIO */ 
+.portfolio { padding: 120px 0; background: var(--cream); } 
+.portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; } .portfolio-item { position: relative; overflow: hidden; cursor: pointer; height: 300px; }
+.portfolio-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; } 
+.portfolio-item:hover img { transform: scale(1.1); } 
+.portfolio-item::after { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(30,58,95,0); transition: var(--transition); } 
+.portfolio-item:hover::after { background: rgba(30,58,95,0.3); } 
+.portfolio-item::before { content: '\f00e'; font-family: 'Font Awesome 6 Free'; font-weight: 900; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) scale(0); color: var(--white); font-size: 2rem; z-index: 2; transition: var(--transition); opacity: 0; } 
+.portfolio-item:hover::before { transform: translate(-50%, -50%) scale(1); opacity: 1; } .portfolio-extra { max-height: 0; overflow: hidden; transition: max-height 0.8s cubic-bezier(0.4, 0, 0.2, 1); margin-top: 0; } 
+.portfolio-extra.active { max-height: 6000px; margin-top: 20px; } 
+.portfolio-cta { text-align: center; margin-top: 50px; } 
+.btn-portfolio-toggle { display: inline-flex; align-items: center; gap: 15px; padding: 18px 50px; background: var(--primary-blue); color: var(--white); font-family: var(--font-body); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.2rem; border: none; cursor: pointer; transition: var(--transition); } 
+.btn-portfolio-toggle:hover { background: var(--secondary-blue); } 
+.btn-portfolio-toggle i { transition: transform 0.4s ease; } 
+.btn-portfolio-toggle.active i { transform: rotate(180deg); } 
+/* TESTIMONIALS */ 
+.testimonials { padding: 120px 0; background: var(--white); } 
+.testimonials-modern { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; align-items: stretch; } 
+.testimonial-item { background: var(--off-white); padding: 50px 40px; text-align: center; position: relative; transition: var(--transition); border-bottom: 3px solid transparent; display: flex; flex-direction: column; } 
+.testimonial-item:hover { transform: translateY(-10px); box-shadow: 0 20px 50px rgba(30,58,95,0.1); border-bottom-color: var(--primary-blue); } 
+.testimonial-stars { margin-bottom: 25px; } 
+.testimonial-stars i { color: var(--gold); font-size: 1rem; margin: 0 2px; } .testimonial-quote { font-family: var(--font-heading); font-size: 1.1rem; font-style: italic; color: var(--text-dark); line-height: 1.8; margin-bottom: 30px; flex-grow: 1; } .testimonial-author-modern { margin-top: auto; } 
+.author-name { font-family: var(--font-heading); font-size: 1.3rem; color: var(--primary-blue); font-weight: 500; } 
+/* PROCESS */ 
+.process { padding: 120px 0; background: var(--cream); } 
+.process-timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; position: relative; } 
+.process-timeline::before { content: ''; position: absolute; top: 40px; left: 10%; right: 10%; height: 1px; background: var(--light-blue); } 
+.process-step { text-align: center; position: relative; } 
+.step-number { font-family: var(--font-heading); font-size: 2.5rem; color: var(--white); background: var(--primary-blue); width: 80px; height: 80px; border-radius: 50%; display: flex;
+align-items: center; justify-content: center; margin: 0 auto 30px; position: relative; z-index: 2; } 
+.step-content h3 { font-family: var(--font-heading); font-size: 1.3rem; color: var(--primary-blue); margin-bottom: 15px; } 
+.step-content p { font-size: 0.9rem; color: var(--text-light); line-height: 1.7; } 
+/* FAQ */ 
+.faq { padding: 120px 0; background: var(--white); } 
+.faq-container { max-width: 900px; margin: 0 auto; } 
+.faq-item { border-bottom: 1px solid var(--light-blue); overflow: hidden; } .faq-item:first-child { border-top: 1px solid var(--light-blue); } 
+.faq-question { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 25px 0; background: none; border: none; cursor: pointer; text-align: left; font-family: var(--font-heading); font-size: 1.25rem; color: var(--primary-blue); font-weight: 500; transition: var(--transition); } 
+.faq-question:hover { color: var(--accent-blue); } 
+.faq-question span { flex: 1; padding-right: 20px; } 
+.faq-icon { width: 40px; height: 40px; border: 1px solid var(--light-blue); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem; color: var(--primary-blue); transition: var(--transition); flex-shrink: 0; } 
+.faq-item.active .faq-icon { background: var(--primary-blue); color: var(--white); border-color: var(--primary-blue); transform: rotate(180deg); } 
+.faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; } .faq-item.active .faq-answer { max-height: 500px; } 
+.faq-answer-content { padding: 0 0 25px 0; font-size: 0.95rem; color: var(--text-light); line-height: 1.9; } 
+/* CONTACT */ 
+.contact { padding: 120px 0; background: var(--cream); } 
+.contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px; } .contact-text { color: var(--text-light); margin-bottom: 40px; line-height: 1.8; } .contact-details { margin-bottom: 40px; } 
+.contact-item { display: flex; align-items: flex-start; gap: 20px; margin-bottom: 25px; } .contact-item i { font-size: 1.2rem; color: var(--primary-blue); margin-top: 5px; } .contact-item h4 { font-family: var(--font-heading); font-size: 1.1rem; color: var(--primary-blue); margin-bottom: 5px; } 
+.contact-item p { color: var(--text-light); } 
+.social-links { display: flex; gap: 15px; } 
+.social-link { width: 50px; height: 50px; border: 1px solid var(--primary-blue); display: flex; align-items: center; justify-content: center; color: var(--primary-blue); font-size: 1.2rem; transition: var(--transition); } 
+.social-link:hover { background: var(--primary-blue); color: var(--white); } .contact-form-wrapper { background: var(--white); padding: 60px; box-shadow: 0 20px 60px rgba(30,58,95,0.08); } 
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; } 
+.form-group { position: relative; margin-bottom: 35px; }
+.form-group input, .form-group textarea { width: 100%; padding: 15px 0; border: none; border-bottom: 1px solid var(--light-blue); background: transparent; font-family: var(--font-body); font-size: 1rem; color: var(--text-dark); transition: var(--transition); } .form-group input[type="date"] { cursor: pointer; } 
+.form-group input[type="date"]::-webkit-calendar-picker-indicator { cursor: pointer; opacity: 0.6; } 
+.form-group input:focus, .form-group textarea:focus { outline: none; border-bottom-color: var(--primary-blue); } 
+.form-group label { position: absolute; top: 15px; left: 0; font-size: 0.9rem; color: var(--text-light); pointer-events: none; transition: var(--transition); } 
+.form-group input:focus + label, .form-group input:valid + label, .form-group input[type="date"] + label, .form-group textarea:focus + label, .form-group textarea:valid + label { top: -10px; font-size: 0.75rem; color: var(--primary-blue); } 
+.form-group textarea { resize: none; } 
+.submit-btn { width: 100%; padding: 18px 50px; background: var(--primary-blue); color: var(--white); border: none; font-family: var(--font-body); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.2rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 15px; transition: var(--transition); } 
+.submit-btn:hover { background: var(--secondary-blue); } 
+/* FOOTER */ 
+.footer { background: var(--primary-blue); color: var(--white); padding: 60px 0 30px; } .footer-content { display: flex; justify-content: space-between; align-items: center; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.1); } .footer-brand h3 { font-family: var(--font-heading); font-size: 1.8rem; font-weight: 400; } .footer-brand p { font-size: 0.8rem; opacity: 0.7; text-transform: uppercase; letter-spacing: 0.2rem; } 
+.footer-links { display: flex; gap: 30px; } 
+.footer-links a { font-size: 0.85rem; opacity: 0.8; transition: var(--transition); cursor: pointer; } 
+.footer-links a:hover { opacity: 1; color: var(--gold); } 
+.footer-social { display: flex; gap: 20px; } 
+.footer-social a { font-size: 1.2rem; opacity: 0.8; transition: var(--transition); } .footer-social a:hover { opacity: 1; color: var(--gold); } 
+.footer-bottom { display: flex; justify-content: space-between; padding-top: 30px; font-size: 0.85rem; opacity: 0.7; } 
+.footer-bottom i { color: var(--gold); } 
+/* RESPONSIVE */ 
+@media (max-width: 1200px) { 
+.services-grid { grid-template-columns: repeat(2, 1fr); } 
+.service-card { min-height: 380px; } 
+.process-timeline { grid-template-columns: repeat(2, 1fr); } 
+.process-timeline::before { display: none; } 
+.testimonials-modern { grid-template-columns: repeat(2, 1fr); } 
+.testimonial-item:nth-child(3) { grid-column: span 2; max-width: 50%; margin: 0 auto; } 
+.portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+.nav-menu { gap: 25px; } 
+.certificate-overlay { width: 160px; bottom: -20px; right: -20px; } 
+} 
+@media (max-width: 992px) { 
+.nav-menu { position: fixed; top: 0; right: -100%; width: 100%; height: 100vh; background: var(--white); flex-direction: column; justify-content: center; align-items: center; gap: 30px; transition: var(--transition); } 
+.nav-menu.active { right: 0; } 
+.nav-menu .nav-link { color: var(--primary-blue); font-size: 1.2rem; } 
+.nav-toggle { display: flex; } 
+.about-grid { grid-template-columns: 1fr; gap: 60px; } 
+.contact-grid { grid-template-columns: 1fr; gap: 60px; } 
+.footer-content { flex-direction: column; gap: 30px; text-align: center; } .footer-bottom { flex-direction: column; text-align: center; gap: 10px; } .testimonials-modern { grid-template-columns: 1fr; } 
+.testimonial-item:nth-child(3) { grid-column: span 1; max-width: 100%; } .faq-question { font-size: 1.1rem; } 
+.certificate-overlay { width: 150px; bottom: -15px; right: 10px; } 
+} 
+@media (max-width: 768px) { 
+.services-grid { grid-template-columns: 1fr; } 
+.service-card { min-height: auto; } 
+.process-timeline { grid-template-columns: 1fr; } 
+.portfolio-grid { grid-template-columns: 1fr; } 
+.portfolio-item { height: 250px; } 
+.form-row { grid-template-columns: 1fr; } 
+.contact-form-wrapper { padding: 40px 30px; } 
+.footer-links { flex-wrap: wrap; justify-content: center; gap: 20px; } 
+.preloader-text { font-size: 1.8rem; } 
+.faq-question { font-size: 1rem; padding: 20px 0; } 
+.faq-icon { width: 35px; height: 35px; } 
+.certificate-overlay { width: 130px; bottom: -15px; right: 5px; } 
+} 
+@media (max-width: 480px) { 
+.hero-title { font-size: 2.8rem; } 
+.hero-subtitle { letter-spacing: 0.2rem; } 
+.section-title { font-size: 1.8rem; } 
+.image-frame img { height: 400px; } 
+.testimonial-item { padding: 40px 25px; } 
+.preloader-text { font-size: 1.5rem; letter-spacing: 0.1rem; } 
+.preloader-line { width: 120px; } 
+.certificate-overlay { width: 110px; bottom: -10px; right: 5px; } 
+} 
+</style> 
+</head> 
+<body> 
+<!-- PRELOADER -->
+<div class="preloader" id="preloader"> 
+<div class="preloader-content"> 
+<span class="preloader-text">Anna Paola Tassi</span> 
+<div class="preloader-line"></div> 
+</div> 
+</div> 
+<!-- LIGHTBOX --> 
+<div class="lightbox" id="lightbox"> 
+<button class="lightbox-close" id="lightboxClose" aria-label="Chiudi 
+immagine">&times;</button> 
+<img src="" alt="Immagine" class="lightbox-image" id="lightboxImage"> </div> 
+<!-- NAVBAR --> 
+<nav class="navbar" id="navbar" role="navigation" aria-label="Menu principale"> <div class="nav-container"> 
+<a href="#home" class="logo" id="logo" aria-label="Anna Paola Tassi Wedding Planner"> 
+<span class="logo-text">Anna Paola Tassi</span> 
+<span class="logo-subtitle">Wedding Planner</span> 
+</a> 
+<div class="nav-menu" id="navMenu"> 
+<a href="#home" class="nav-link active">Home</a> 
+<a href="#about" class="nav-link">Chi Sono</a> 
+<a href="#services" class="nav-link">Servizi</a> 
+<a href="#portfolio" class="nav-link">Portfolio</a> 
+<a href="#testimonials" class="nav-link">Recensioni</a> 
+<a href="#faq" class="nav-link">FAQ</a> 
+<a href="#contact" class="nav-link">Contatti</a> 
+</div> 
+<div class="nav-toggle" id="navToggle" aria-label="Apri menu"> 
+<span></span><span></span><span></span> 
+</div> 
+</div> 
+</nav> 
+<!-- HERO --> 
+<header class="hero" id="home"> 
+<div class="hero-video-container"> 
+<div class="hero-video-wrapper"> 
+<iframe 
+id="youtubeVideo" 
+src="https://www.youtube.com/embed/j5Qo_pcywE8?autoplay=1&mute=1&loop=1&playlist=j 5Qo_pcywE8&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&enablejsap i=1"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+allowfullscreen title="Video matrimonio" loading="lazy"> 
+</iframe> 
+</div> 
+<div class="hero-overlay"></div> 
+</div> 
+<div class="hero-content"> 
+<h1 class="hero-title">Anna Paola Tassi</h1> 
+<p class="hero-subtitle">Wedding Planner</p> 
+<p class="hero-tagline">Trasformo i vostri sogni in momenti indimenticabili</p> <a href="#about" class="hero-btn">Inizia il Viaggio</a> 
+</div> 
+<div class="scroll-indicator"><div class="scroll-line"></div></div> 
+</header> 
+<!-- ABOUT --> 
+<section class="about" id="about" aria-labelledby="about-title"> 
+<div class="container"> 
+<div class="about-grid"> 
+<div class="about-image"> 
+<div class="image-frame"> 
+<img src="https://i.ibb.co/v4vjndVs/1-20251028-121300-0000.png" alt="Anna Paola Tassi - Wedding Planner professionista" loading="lazy"> 
+</div> 
+<div class="certificate-overlay" id="certificateOverlay" title="Certificato Wedding Planner"> 
+<img src="https://i.ibb.co/1GqsYnK3/TASSI-WP-rev-0.png" alt="Certificato Professional Wedding Planner - Anna Paola Tassi" loading="lazy"> 
+</div> 
+</div> 
+<div class="about-content"> 
+<span class="section-subtitle">Chi Sono</span> 
+<h2 class="section-title" id="about-title">La Vostra Storia d'Amore Merita di Essere Raccontata</h2> 
+<p class="about-text">Sono Anna Paola Tassi, <strong>Wedding 
+Planner</strong> con una profonda passione per l'organizzazione e la bellezza dei momenti condivisi. Credo che ogni evento – che sia un matrimonio, un compleanno o un incontro aziendale – debba saper suscitare emozioni, raccontare un sentire autentico e riflettere i valori delle persone che lo vivono.</p> 
+<p class="about-text">Opero principalmente nelle Marche, in Umbria e in tutta Italia, selezionando le location più belle e i fornitori più affidabili. Al centro ci sono sempre i rapporti umani: l'ascolto, la fiducia, il rispetto delle storie e dei desideri. È attraverso questa sinergia che un'idea diventa un'esperienza curata, armoniosa e capace di toccare il cuore.</p> 
+<a href="#contact" class="about-btn">Raccontami il Tuo Sogno</a> 
+</div> 
+</div>
+</div> 
+</section> 
+<!-- SERVICES --> 
+<section class="services" id="services" aria-labelledby="services-title"> <div class="container"> 
+<div class="section-header"> 
+<span class="section-subtitle">Servizi</span> 
+<h2 class="section-title" id="services-title">Come Posso Aiutarvi</h2> <p class="section-description">Offro servizi personalizzati di wedding planning per rendere il vostro giorno speciale assolutamente perfetto e senza stress.</p> </div> 
+<div class="services-grid"> 
+<article class="service-card"> 
+<div class="service-icon"><i class="fas fa-gem"></i></div> 
+<h3 class="service-title">Full Planning</h3> 
+<p class="service-text">Gestione completa del vostro matrimonio, dalla prima consulenza fino al giorno del "Sì". Mi occupo di ogni dettaglio, dalla scelta della location alla coordinazione dei fornitori.</p> 
+<div class="service-link-wrapper"><a href="#contact" class="service-link">Scopri di più <i class="fas fa-arrow-right"></i></a></div> 
+</article> 
+<article class="service-card"> 
+<div class="service-icon"><i class="fas fa-calendar-check"></i></div> <h3 class="service-title">Coordinamento</h3> 
+<p class="service-text">Per chi ha già organizzato ma desidera una wedding planner professionista per coordinare il giorno delle nozze con serenità.</p> <div class="service-link-wrapper"><a href="#contact" class="service-link">Scopri di più <i class="fas fa-arrow-right"></i></a></div> 
+</article> 
+<article class="service-card"> 
+<div class="service-icon"><i class="fas fa-paint-brush"></i></div> 
+<h3 class="service-title">Design & Styling</h3> 
+<p class="service-text">Creazione del concept visivo e dell'atmosfera perfetta per il vostro matrimonio, dai colori ai dettagli decorativi che renderanno unico il vostro evento.</p> 
+<div class="service-link-wrapper"><a href="#contact" class="service-link">Scopri di più <i class="fas fa-arrow-right"></i></a></div> 
+</article> 
+<article class="service-card"> 
+<div class="service-icon"><i class="fas fa-plane"></i></div> 
+<h3 class="service-title">Destination Wedding</h3> 
+<p class="service-text">Organizzazione di matrimoni in Italia per coppie internazionali che sognano di sposarsi nel paese più romantico del mondo.</p> <div class="service-link-wrapper"><a href="#contact" class="service-link">Scopri di più <i class="fas fa-arrow-right"></i></a></div> 
+</article> 
+</div>
+</div> 
+</section> 
+<!-- PORTFOLIO --> 
+<section class="portfolio" id="portfolio" aria-labelledby="portfolio-title"> <div class="container"> 
+<div class="section-header"> 
+<span class="section-subtitle">I Miei Lavori</span> 
+<h2 class="section-title" id="portfolio-title">Portfolio</h2> 
+</div> 
+<div class="portfolio-grid" id="portfolioGrid"> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/jPxkCbC8/IMG-20251030-WA0010.jpg"><img src="https://i.ibb.co/jPxkCbC8/IMG-20251030-WA0010.jpg" alt="Matrimonio elegante in villa storica" loading="lazy"></div> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/60FH0RsC/IMG-20250720-WA0016.jpg"><img src="https://i.ibb.co/60FH0RsC/IMG-20250720-WA0016.jpg" alt="Cerimonia all'aperto tra gli ulivi" loading="lazy"></div> 
+<div class="portfolio-item" data-src="https://i.ibb.co/tMnWxcs4/G12A8273.jpg"><img src="https://i.ibb.co/tMnWxcs4/G12A8273.jpg" alt="Allestimento tavolo imperiale" loading="lazy"></div> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/zczftk7/IMG-20250916-170444-394.jpg"><img src="https://i.ibb.co/zczftk7/IMG-20250916-170444-394.jpg" alt="Sposi durante il primo ballo" loading="lazy"></div> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/hxkBMgYg/IMG-20250916-170500-857.jpg"><img src="https://i.ibb.co/hxkBMgYg/IMG-20250916-170500-857.jpg" alt="Bouquet da sposa con rose bianche" loading="lazy"></div> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/Q7PCyKGq/DSCF4213.jpg"><img 
+src="https://i.ibb.co/Q7PCyKGq/DSCF4213.jpg" alt="Location matrimonio con vista sulle colline" loading="lazy"></div> 
+</div> 
+<div class="portfolio-extra" id="portfolioExtra"> 
+<div class="portfolio-grid"> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/1GKhC9r7/IMG-20251030-WA0012.jpg"><img src="https://i.ibb.co/1GKhC9r7/IMG-20251030-WA0012.jpg" alt="Ricevimento serale in giardino" loading="lazy"></div> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/tMjrG6S6/1721240.webp"><img 
+src="https://i.ibb.co/tMjrG6S6/1721240.webp" alt="Mise en place elegante" loading="lazy"></div>
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/Lhr7sjS8/IMG-20250719-191235.jpg"><img 
+src="https://i.ibb.co/Lhr7sjS8/IMG-20250719-191235.jpg" alt="Arco floreale cerimonia civile" loading="lazy"></div> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/0RtdPKqL/DSCF9254.jpg"><img 
+src="https://i.ibb.co/0RtdPKqL/DSCF9254.jpg" alt="Taglio della torta nuziale" loading="lazy"></div> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/1YDfVxvn/20250720-121411-0002.png"><img src="https://i.ibb.co/1YDfVxvn/20250720-121411-0002.png" alt="Tableau de mariage cornici dorate" loading="lazy"></div> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/Y71F2vZm/dsc8388-2-389189-172600293747512.webp"><img src="https://i.ibb.co/Y71F2vZm/dsc8388-2-389189-172600293747512.webp" alt="Sposi felici al tramonto" loading="lazy"></div> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/ksbgWzTH/visualizza-foto-recenti-2-389189-172600283056655.we bp"><img 
+src="https://i.ibb.co/ksbgWzTH/visualizza-foto-recenti-2-389189-172600283056655.webp" alt="Confettata elegante" loading="lazy"></div> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/RkHv9bM1/photo-2025-04-10-18-00-33-2-2-389189-174581927312 410.webp"><img 
+src="https://i.ibb.co/RkHv9bM1/photo-2025-04-10-18-00-33-2-2-389189-174581927312410. webp" alt="Cerimonia romantica borgo medievale" loading="lazy"></div> <div class="portfolio-item" 
+data-src="https://i.ibb.co/v68z99FT/264286b5-82ec-433f-b356-bf7678864a37-2-389189-172 600292815890.webp"><img 
+src="https://i.ibb.co/v68z99FT/264286b5-82ec-433f-b356-bf7678864a37-2-389189-1726002 92815890.webp" alt="Party fuochi d'artificio" loading="lazy"></div> 
+<!-- NUOVE FOTO --> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/tPKVntz8/matrimonio-duomochiaravalle-casalondei-47.jpg"><img src="https://i.ibb.co/tPKVntz8/matrimonio-duomochiaravalle-casalondei-47.jpg" alt="Matrimonio Duomo Chiaravalle Casa Londei" loading="lazy"></div> <div class="portfolio-item" 
+data-src="https://i.ibb.co/G44LncXd/matrimonio-duomochiaravalle-casalondei-37.jpg"><img src="https://i.ibb.co/G44LncXd/matrimonio-duomochiaravalle-casalondei-37.jpg" alt="Matrimonio Duomo Chiaravalle Casa Londei" loading="lazy"></div> <div class="portfolio-item" 
+data-src="https://i.ibb.co/1fWfSC8R/matrimonio-duomochiaravalle-casalondei-60.jpg"><img src="https://i.ibb.co/1fWfSC8R/matrimonio-duomochiaravalle-casalondei-60.jpg" alt="Matrimonio Duomo Chiaravalle Casa Londei" loading="lazy"></div> <div class="portfolio-item" 
+data-src="https://i.ibb.co/v438Hh9r/matrimonio-duomochiaravalle-casalondei-35.jpg"><img src="https://i.ibb.co/v438Hh9r/matrimonio-duomochiaravalle-casalondei-35.jpg" alt="Matrimonio Duomo Chiaravalle Casa Londei" loading="lazy"></div>
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/pBZXWvFn/matrimonio-duomochiaravalle-casalondei-6.jpg"><img src="https://i.ibb.co/pBZXWvFn/matrimonio-duomochiaravalle-casalondei-6.jpg" alt="Matrimonio Duomo Chiaravalle Casa Londei" loading="lazy"></div> <div class="portfolio-item" 
+data-src="https://i.ibb.co/dsCvbsxN/SARA-ALEC-900.jpg"><img 
+src="https://i.ibb.co/dsCvbsxN/SARA-ALEC-900.jpg" alt="Matrimonio Sara e Alec" loading="lazy"></div> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/Pz61pwmw/mg31932-2-2-389189-174581863176270.webp"><img src="https://i.ibb.co/Pz61pwmw/mg31932-2-2-389189-174581863176270.webp" alt="Cerimonia elegante nelle Marche" loading="lazy"></div> 
+<div class="portfolio-item" 
+data-src="https://i.ibb.co/xtsG8tSX/DSCF9331.jpg"><img 
+src="https://i.ibb.co/xtsG8tSX/DSCF9331.jpg" alt="Dettaglio allestimento matrimonio" loading="lazy"></div> 
+</div> 
+</div> 
+<div class="portfolio-cta"> 
+<button class="btn-portfolio-toggle" id="portfolioToggle" aria-expanded="false" aria-controls="portfolioExtra"> 
+<span class="btn-text">Vedi Tutto il Portfolio</span> 
+<i class="fas fa-chevron-down"></i> 
+</button> 
+</div> 
+</div> 
+</section> 
+<!-- TESTIMONIALS --> 
+<section class="testimonials" id="testimonials" aria-labelledby="testimonials-title"> <div class="container"> 
+<div class="section-header"> 
+<span class="section-subtitle">Cosa Dicono di Me</span> 
+<h2 class="section-title" id="testimonials-title">Recensioni</h2> 
+</div> 
+<div class="testimonials-modern"> 
+<article class="testimonial-item" itemscope itemtype="https://schema.org/Review"> <div class="testimonial-stars" aria-label="5 stelle"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div> 
+<p class="testimonial-quote" itemprop="reviewBody">"Vivendo all'estero ci siamo affidati ad Anna Paola per la preparazione del nostro matrimonio in Italia. Sin da subito si è messa a nostra completa disposizione con pazienza e professionalità. Ha consigliato eccellenti fornitori e ha trovato sempre ottime soluzioni in tempi rapidissimi. Anna Paola ha dimostrato poter affrontare situazioni impreviste risolvendole in tempi record. Tutto ha superato le mie aspettative."</p>
+<div class="testimonial-author-modern"><span class="author-name" 
+itemprop="author">Claudio e Mariana</span></div> 
+</article> 
+<article class="testimonial-item" itemscope itemtype="https://schema.org/Review"> <div class="testimonial-stars" aria-label="5 stelle"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div> 
+<p class="testimonial-quote" itemprop="reviewBody">"Anna Paola ha reso il nostro matrimonio una favola! Lei è sempre stata super disponibile ad ogni esigenza, ci ha fatto risparmiare tantissimo tempo e grazie ai suoi contatti anche tanti soldi, durante il matrimonio è andato tutto alla perfezione senza alcun problema, ancora grazie mille di cuore!"</p> 
+<div class="testimonial-author-modern"><span class="author-name" 
+itemprop="author">Matteo e Cecilia</span></div> 
+</article> 
+<article class="testimonial-item" itemscope itemtype="https://schema.org/Review"> <div class="testimonial-stars" aria-label="5 stelle"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div> 
+<p class="testimonial-quote" itemprop="reviewBody">"Grazie mille, sei stata di grande aiuto, il tuo punto forte a nostro parere sono le idee e possibilità che ci hai mostrato e la tua competenza e rete di fornitori al top! Ricorderemo per sempre il nostro matrimonio, grazie ancora da Sergio e Francesca."</p> 
+<div class="testimonial-author-modern"><span class="author-name" 
+itemprop="author">Sergio e Francesca</span></div> 
+</article> 
+</div> 
+</div> 
+</section> 
+<!-- PROCESS --> 
+<section class="process" id="process" aria-labelledby="process-title"> <div class="container"> 
+<div class="section-header"> 
+<span class="section-subtitle">Il Processo</span> 
+<h2 class="section-title" id="process-title">Come Lavoriamo Insieme</h2> </div> 
+<div class="process-timeline"> 
+<div class="process-step"> 
+<div class="step-number">01</div> 
+<div class="step-content"><h3>Primo Incontro</h3><p>Ci conosciamo e parliamo dei vostri sogni, delle vostre aspettative e del budget per il vostro matrimonio.</p></div> </div> 
+<div class="process-step"> 
+<div class="step-number">02</div> 
+<div class="step-content"><h3>Progettazione</h3><p>Creo una proposta personalizzata con concept, mood board e timeline dettagliata per il vostro evento.</p></div>
+</div> 
+<div class="process-step"> 
+<div class="step-number">03</div> 
+<div class="step-content"><h3>Organizzazione</h3><p>Coordino tutti i fornitori, gestisco i contratti e curo ogni aspetto logistico del matrimonio.</p></div> </div> 
+<div class="process-step"> 
+<div class="step-number">04</div> 
+<div class="step-content"><h3>Il Grande Giorno</h3><p>Supervisiono ogni momento, assicurandomi che tutto sia perfetto mentre voi vi godete la festa.</p></div> </div> 
+</div> 
+</div> 
+</section> 
+<!-- FAQ --> 
+<section class="faq" id="faq" aria-labelledby="faq-title"> 
+<div class="container"> 
+<div class="section-header"> 
+<span class="section-subtitle">Domande Frequenti</span> 
+<h2 class="section-title" id="faq-title">Tutto Quello che C'è da Sapere</h2> </div> 
+<div class="faq-container"> 
+<div class="faq-item"> 
+<button class="faq-question" aria-expanded="false"><span>In cosa consiste nello specifico il lavoro di una wedding planner?</span><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></button> 
+<div class="faq-answer"><div class="faq-answer-content">Una wedding planner è la professionista che trasforma la vostra visione in realtà, accompagnandovi in ogni fase dell'organizzazione. Mi occupo della ricerca e selezione delle location, della scelta e coordinamento di tutti i fornitori (catering, fotografi, fioristi, musicisti, allestitori), della gestione del budget e delle tempistiche, della creazione del concept estetico e del design dell'evento. Curo ogni dettaglio, dalla partecipazione alla bomboniera. Il giorno delle nozze coordino l'intera giornata e gestisco eventuali imprevisti, permettendovi di vivere il vostro momento speciale senza pensieri.</div></div> 
+</div> 
+<div class="faq-item"> 
+<button class="faq-question" aria-expanded="false"><span>Una wedding planner è solo per chi ha un budget elevato?</span><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></button> 
+<div class="faq-answer"><div class="faq-answer-content">Assolutamente no, questo è uno dei miti più diffusi da sfatare. Anzi, proprio chi ha un budget più contenuto può trarre enormi benefici dalla collaborazione con una professionista: grazie alla mia esperienza e alla rete di fornitori consolidata, sono in grado di ottimizzare ogni euro investito, evitare sprechi, negoziare condizioni migliori e suggerire alternative creative. Il mio obiettivo è sempre massimizzare il valore del vostro investimento, qualunque esso sia.</div></div> </div> 
+<div class="faq-item">
+<button class="faq-question" aria-expanded="false"><span>Affidarsi a una wedding planner permette davvero di risparmiare?</span><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></button> 
+<div class="faq-answer"><div class="faq-answer-content">Sì, nella maggior parte dei casi comporta un risparmio significativo. Conosco personalmente i migliori fornitori del territorio e ho con loro rapporti consolidati che mi permettono di ottenere prezzi vantaggiosi. Inoltre, la mia esperienza mi consente di evitare errori comuni che spesso si traducono in costi imprevisti. So esattamente cosa serve, quali sono i prezzi di mercato reali e dove è possibile ottimizzare senza compromettere la qualità.</div></div> 
+</div> 
+<div class="faq-item"> 
+<button class="faq-question" aria-expanded="false"><span>Organizzi matrimoni solo nelle Marche?</span><div class="faq-icon"><i class="fas 
+fa-chevron-down"></i></div></button> 
+<div class="faq-answer"><div class="faq-answer-content">No, non mi limito esclusivamente alle Marche. Sebbene questa meravigliosa regione rappresenti il mio territorio d'elezione, dove conosco ogni location e i migliori professionisti del settore, sono disponibile ad organizzare matrimoni ed eventi in tutta Italia e anche all'estero per coppie che desiderano un destination wedding.</div></div> 
+</div> 
+<div class="faq-item"> 
+<button class="faq-question" aria-expanded="false"><span>Sarai presente nel giorno del matrimonio?</span><div class="faq-icon"><i class="fas 
+fa-chevron-down"></i></div></button> 
+<div class="faq-answer"><div class="faq-answer-content">Assolutamente sì, la mia presenza nel giorno del matrimonio è garantita. Sarò al vostro fianco coordinando ogni momento della giornata: dall'arrivo dei fornitori alla cerimonia, dal ricevimento fino al taglio della torta. Mi occuperò di gestire la timeline e risolvere qualsiasi imprevisto, permettendovi di vivere ogni istante in totale serenità.</div></div> 
+</div> 
+<div class="faq-item"> 
+<button class="faq-question" aria-expanded="false"><span>Con quanto anticipo dovremmo contattarti?</span><div class="faq-icon"><i class="fas 
+fa-chevron-down"></i></div></button> 
+<div class="faq-answer"><div class="faq-answer-content">L'ideale sarebbe contattarmi con circa 12 mesi di anticipo, per lavorare con calma e avere accesso alle migliori location e fornitori. Tuttavia, se state organizzando un matrimonio con tempistiche più strette, non esitate a contattarmi: sono specializzata anche nel coordinamento di matrimoni last minute. Con la giusta organizzazione e una rete di fornitori affidabili, è possibile realizzare un evento meraviglioso anche in pochi mesi.</div></div> </div> 
+<div class="faq-item"> 
+<button class="faq-question" aria-expanded="false"><span>E se non avessimo ancora un'idea chiara del budget?</span><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></button> 
+<div class="faq-answer"><div class="faq-answer-content">Nessun problema, è una situazione molto comune. Insieme analizzeremo le vostre priorità e aspettative, e vi aiuterò a definire un budget realistico e sostenibile. Vi guiderò nella comprensione dei costi
+reali, indicandovi dove vale la pena investire di più e dove invece è possibile risparmiare senza rinunciare alla qualità.</div></div> 
+</div> 
+<div class="faq-item"> 
+<button class="faq-question" aria-expanded="false"><span>In cosa consiste il primo incontro conoscitivo?</span><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></button> 
+<div class="faq-answer"><div class="faq-answer-content">Il primo incontro è gratuito e senza impegno, dedicato a conoscerci reciprocamente. Mi racconterete la vostra storia, i vostri sogni e le vostre aspettative. Ascolterò attentamente le vostre idee e cercherò di comprendere il vostro stile e ciò che per voi è davvero importante. Da parte mia, vi spiegherò come lavoro e quali servizi offro. È il momento per fare tutte le domande che desiderate e capire se c'è la giusta sintonia per lavorare insieme.</div></div> </div> 
+<div class="faq-item"> 
+<button class="faq-question" aria-expanded="false"><span>Chi prende le decisioni finali sul matrimonio?</span><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></button> 
+<div class="faq-answer"><div class="faq-answer-content">Le decisioni sono sempre e unicamente vostre, al 100%. Il mio ruolo è guidarvi, consigliarvi e presentarvi le migliori opzioni possibili, ma la scelta finale spetta sempre a voi. Sono qui per ascoltarvi e tradurre le vostre idee in proposte concrete, mai per imporvi nulla. Voi sognate, io realizzo.</div></div> 
+</div> 
+</div> 
+</div> 
+</section> 
+<!-- CONTACT --> 
+<section class="contact" id="contact" aria-labelledby="contact-title"> 
+<div class="container"> 
+<div class="contact-grid"> 
+<div class="contact-info"> 
+<span class="section-subtitle">Contatti</span> 
+<h2 class="section-title" id="contact-title">Iniziamo a Pianificare il Vostro Matrimonio</h2> 
+<p class="contact-text">Sono qui per trasformare i vostri sogni in realtà. Contattatemi per una consulenza gratuita e iniziamo insieme questo meraviglioso viaggio verso il vostro matrimonio perfetto.</p> 
+<div class="contact-details"> 
+<div class="contact-item"> 
+<i class="fas fa-phone"></i> 
+<div><h4>Telefono</h4><p><a href="tel:+393358419575" 
+style="color:inherit;">+39 335 841 9575</a></p></div> 
+</div> 
+<div class="contact-item"> 
+<i class="fas fa-envelope"></i>
+<div><h4>Email</h4><p><a href="mailto:annapaolatassi@gmail.com" style="color:inherit;">annapaolatassi@gmail.com</a></p></div> 
+</div> 
+<div class="contact-item"> 
+<i class="fas fa-map-marker-alt"></i> 
+<div><h4>Area Operativa</h4><p>Marche, Umbria (Perugia) e tutta 
+Italia</p></div> 
+</div> 
+</div> 
+<div class="social-links"> 
+<a 
+href="https://www.instagram.com/annapaolatassi?igsh=MWR1MGw5dnVsZXBwaA==" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a> 
+<a 
+href="https://www.matrimonio.com/wedding-planner/anna-paola-wedding-and-event-planner- -e389189" class="social-link" aria-label="Matrimonio.com" target="_blank" rel="noopener noreferrer"><i class="fas fa-heart"></i></a> 
+</div> 
+</div> 
+<div class="contact-form-wrapper"> 
+<form class="contact-form" id="contactForm" 
+action="https://formsubmit.co/annapaolatassi@gmail.com" method="POST"> <input type="hidden" name="_subject" value="Nuova richiesta Wedding Planner - Dal sito web"> 
+<input type="hidden" name="_captcha" value="false"> 
+<input type="hidden" name="_template" value="table"> 
+<input type="hidden" name="_next" id="formNext" value=""> 
+<div class="form-row"> 
+<div class="form-group"><input type="text" id="name" name="nome" 
+required><label for="name">Il Vostro Nome</label></div> 
+<div class="form-group"><input type="text" id="partner" name="partner" required><label for="partner">Nome del Partner</label></div> 
+</div> 
+<div class="form-row"> 
+<div class="form-group"><input type="email" id="email" name="email" required><label for="email">Email</label></div> 
+<div class="form-group"><input type="tel" id="phone" name="telefono" required><label for="phone">Telefono</label></div> 
+</div> 
+<div class="form-group"><input type="date" id="date" name="data_evento" required><label for="date">Data del Matrimonio (anche indicativa)</label></div> <div class="form-group"><textarea id="message" name="messaggio" rows="4" required></textarea><label for="message">Raccontatemi del vostro sogno...</label></div> <button type="submit" class="submit-btn"><span>Invia Messaggio</span><i class="fas fa-paper-plane"></i></button> 
+</form> 
+</div>
+</div> 
+</div> 
+</section> 
+<!-- FOOTER --> 
+<footer class="footer" role="contentinfo"> 
+<div class="container"> 
+<div class="footer-content"> 
+<div class="footer-brand"><h3>Anna Paola Tassi</h3><p>Wedding 
+Planner</p></div> 
+<nav class="footer-links" aria-label="Link footer"> 
+<a href="#home">Home</a> 
+<a href="#about">Chi Sono</a> 
+<a href="#services">Servizi</a> 
+<a href="#portfolio">Portfolio</a> 
+<a href="#faq">FAQ</a> 
+<a href="#contact">Contatti</a> 
+</nav> 
+<div class="footer-social"> 
+<a 
+href="https://www.instagram.com/annapaolatassi?igsh=MWR1MGw5dnVsZXBwaA==" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a> 
+<a 
+href="https://www.matrimonio.com/wedding-planner/anna-paola-wedding-and-event-planner- -e389189" aria-label="Matrimonio.com" target="_blank" rel="noopener noreferrer"><i class="fas fa-heart"></i></a> 
+</div> 
+</div> 
+<div class="footer-bottom"> 
+<p>&copy; 2025 Anna Paola Tassi - Wedding Planner. Tutti i diritti riservati.</p> <p>Made with <i class="fas fa-heart"></i> in Italy</p> 
+</div> 
+</div> 
+</footer> 
+<script> 
+// PRELOADER 
+window.addEventListener('load', function() { 
+setTimeout(function() { document.getElementById('preloader').classList.add('hidden'); }, 800); 
+}); 
+setTimeout(function() { 
+var p = document.getElementById('preloader'); 
+if (p && !p.classList.contains('hidden')) p.classList.add('hidden'); 
+}, 3000); 
+// NAVBAR
+var navbar = document.getElementById('navbar'); 
+var lastScroll = 0; 
+window.addEventListener('scroll', function() { 
+var cs = window.pageYOffset; 
+if (cs > 100) { navbar.classList.add('scrolled'); } else { 
+navbar.classList.remove('scrolled'); } 
+if (cs > lastScroll && cs > 200) { navbar.style.transform = 'translateY(-100%)'; } else { navbar.style.transform = 'translateY(0)'; } 
+lastScroll = cs; 
+}); 
+// MOBILE MENU 
+var navToggle = document.getElementById('navToggle'); 
+var navMenu = document.getElementById('navMenu'); 
+navToggle.addEventListener('click', function() { 
+navToggle.classList.toggle('active'); 
+navMenu.classList.toggle('active'); 
+document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : ''; }); 
+document.querySelectorAll('.nav-link').forEach(function(link) { 
+link.addEventListener('click', function() { 
+navToggle.classList.remove('active'); 
+navMenu.classList.remove('active'); 
+document.body.style.overflow = ''; 
+}); 
+}); 
+// SMOOTH SCROLL 
+document.querySelectorAll('a[href^="#"]').forEach(function(anchor) { anchor.addEventListener('click', function(e) { 
+e.preventDefault(); 
+var target = document.querySelector(this.getAttribute('href')); 
+if (target) { window.scrollTo({ top: target.offsetTop - 80, behavior: 'smooth' }); } }); 
+}); 
+// PORTFOLIO TOGGLE 
+var portfolioToggle = document.getElementById('portfolioToggle'); 
+var portfolioExtra = document.getElementById('portfolioExtra'); 
+portfolioToggle.addEventListener('click', function() { 
+portfolioExtra.classList.toggle('active'); 
+portfolioToggle.classList.toggle('active'); 
+var isExpanded = portfolioExtra.classList.contains('active'); 
+portfolioToggle.setAttribute('aria-expanded', isExpanded); 
+portfolioToggle.querySelector('.btn-text').textContent = isExpanded ? 'Mostra Meno' : 'Vedi Tutto il Portfolio'; 
+if (isExpanded) { 
+portfolioExtra.querySelectorAll('.portfolio-item').forEach(function(item, i) {
+item.style.opacity = '0'; 
+item.style.transform = 'translateY(30px)'; 
+setTimeout(function() { 
+item.style.transition = 'opacity 0.5s ease, transform 0.5s ease'; 
+item.style.opacity = '1'; 
+item.style.transform = 'translateY(0)'; 
+}, 100 + (i * 60)); 
+}); 
+} 
+}); 
+// FAQ 
+document.querySelectorAll('.faq-item').forEach(function(item) { 
+item.querySelector('.faq-question').addEventListener('click', function() { var isActive = item.classList.contains('active'); 
+document.querySelectorAll('.faq-item').forEach(function(i) { 
+i.classList.remove('active'); 
+i.querySelector('.faq-question').setAttribute('aria-expanded', 'false'); 
+}); 
+if (!isActive) { item.classList.add('active'); this.setAttribute('aria-expanded', 'true'); } }); 
+}); 
+// LIGHTBOX 
+var lightbox = document.getElementById('lightbox'); 
+var lightboxImage = document.getElementById('lightboxImage'); 
+function openLightbox(src, alt) { 
+lightboxImage.src = src; 
+lightboxImage.alt = alt || ''; 
+lightbox.classList.add('active'); 
+document.body.style.overflow = 'hidden'; 
+} 
+function closeLightbox() { 
+lightbox.classList.remove('active'); 
+document.body.style.overflow = ''; 
+} 
+document.querySelectorAll('.portfolio-item').forEach(function(item) { item.addEventListener('click', function() { 
+openLightbox(this.getAttribute('data-src') || this.querySelector('img').src, this.querySelector('img').alt); 
+}); 
+}); 
+var cert = document.getElementById('certificateOverlay'); 
+if (cert) { 
+cert.addEventListener('click', function() { 
+openLightbox('https://i.ibb.co/1GqsYnK3/TASSI-WP-rev-0.png', 'Certificato Professional Wedding Planner - Anna Paola Tassi'); 
+});
+} 
+document.getElementById('lightboxClose').addEventListener('click', closeLightbox); lightbox.addEventListener('click', function(e) { if (e.target === lightbox) closeLightbox(); }); document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeLightbox(); }); 
+// SCROLL ANIMATIONS 
+var observer = new IntersectionObserver(function(entries) { 
+entries.forEach(function(entry) { 
+if (entry.isIntersecting) { 
+entry.target.style.opacity = '1'; 
+entry.target.style.transform = 'translateY(0)'; 
+observer.unobserve(entry.target); 
+} 
+}); 
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' }); 
+document.querySelectorAll('.about-image, .about-content, .service-card, .process-step, .testimonial-item, .contact-info, .contact-form-wrapper, .faq-item').forEach(function(el, i) { el.style.opacity = '0'; 
+el.style.transform = 'translateY(30px)'; 
+el.style.transition = 'opacity 0.6s ease ' + (i * 0.05) + 's, transform 0.6s ease ' + (i * 0.05) + 's'; 
+observer.observe(el); 
+}); 
+document.querySelectorAll('#portfolioGrid > .portfolio-item').forEach(function(el, i) { el.style.opacity = '0'; 
+el.style.transform = 'translateY(30px)'; 
+el.style.transition = 'opacity 0.6s ease ' + (i * 0.1) + 's, transform 0.6s ease ' + (i * 0.1) + 's'; 
+observer.observe(el); 
+}); 
+// ACTIVE NAV 
+var sections = document.querySelectorAll('section[id], header[id]'); 
+var navLinks = document.querySelectorAll('.nav-link'); 
+window.addEventListener('scroll', function() { 
+var current = ''; 
+sections.forEach(function(s) { if (scrollY >= s.offsetTop - 200) current = s.getAttribute('id'); }); 
+navLinks.forEach(function(l) { 
+l.classList.remove('active'); 
+if (l.getAttribute('href') === '#' + current) l.classList.add('active'); 
+}); 
+}); 
+// FORM 
+var formNext = document.getElementById('formNext');
+if (formNext) formNext.value = window.location.href.split('?')[0] + '?submitted=true'; if (window.location.search.includes('submitted=true')) { 
+var wrapper = document.querySelector('.contact-form-wrapper'); 
+if (wrapper) wrapper.innerHTML = '<div style="text-align:center;padding:60px 40px;"><i class="fas fa-check-circle" 
+style="font-size:4rem;color:#27ae60;margin-bottom:20px;display:block;"></i><h3 style="font-family:Cormorant 
+Garamond,serif;font-size:2rem;color:#1e3a5f;margin-bottom:15px;">Messaggio Inviato!</h3><p style="color:#636e72;line-height:1.8;">Grazie per avermi contattato.<br>Ti risponderò al più presto!</p></div>'; 
+window.history.replaceState({}, document.title, window.location.href.split('?')[0]); } 
+// LOGO 
+document.getElementById('logo').addEventListener('click', function(e) { e.preventDefault(); 
+window.scrollTo({ top: 0, behavior: 'smooth' }); 
+}); 
+</script> 
+</body> 
+</html>
